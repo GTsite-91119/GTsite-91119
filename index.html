@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grace Tseng</title>
+    <!-- 引入 Google Fonts 的優雅襯線體 (Cormorant Garamond) 與極簡無襯線體 -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #FAFAFA; /* 極淺的暖灰白色背景，比純白更有質感 */
+            color: #555555; /* 優雅的深灰色文字 */
+            padding: 20px;
+            text-align: center;
+            /* 加上微弱的淡入動畫 */
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .container {
+            max-width: 600px;
+        }
+
+        .message {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: clamp(1.8rem, 4vw, 2.8rem); /* 響應式字體大小，手機和電腦版都好看 */
+            font-weight: 400;
+            letter-spacing: 0.03em;
+            line-height: 1.4;
+            color: #4A4A4A;
+        }
+
+        .author {
+            margin-top: 18px;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-size: 0.85rem;
+            font-weight: 300;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: #888888; /* 較淺的灰色作為署名層次 */
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .project-invite {
+            margin-top: 100px;   /* ⬅️ 改這個數字！控制「分隔線」與上方「Grace Tseng」的距離（原本是 64px） */
+            padding-top: 60px;   /* ⬅️ 改這個數字！控制「分隔線」與下方「OCAD U PODCAST」的距離（原本是 48px） */
+            border-top: 1px solid #E6E6E6;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class="message">Website updating, see you soon</p>
+        <p class="author">— Grace Tseng</p>
+        <div class="project-invite">
+            <p class="project-tag">OCAD U Podcast</p>
+            <p class="project-text">
+                While the site is updating, listen to <span>Rethinking Third Spaces in Toronto</span>—a conversation with Finn Fogal &amp; Iris Wang on how we design and share public spaces.
+            </p>
+            <a class="project-link" href="https://youtu.be" target="_blank" rel="noopener noreferrer">
+                Listen on YouTube &rarr;
+            </a>
+        </div>
+    </div>
+    
+</body>
+</html>
